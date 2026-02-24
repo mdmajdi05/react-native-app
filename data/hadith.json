@@ -1,0 +1,53 @@
+{
+  "categories": [
+    {
+      "id": 1,
+      "name": "Sahih Al-Bukhari",
+      "hadithCount": 7563,
+      "hadithList": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "The reward of deeds depends upon the intentions and every person will get the reward according to what he has intended.",
+          "narrator": "Umar ibn Al-Khattab",
+          "collection": "Sahih Al-Bukhari"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "Islam is built on five pillars: testifying that there is none worthy of worship except Allah and that Muhammad is the Messenger of Allah, establishing the prayer, paying the Zakat, fasting Ramadan, and performing Hajj.",
+          "narrator": "Abdullah ibn Umar",
+          "collection": "Sahih Al-Bukhari"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Sahih Muslim",
+      "hadithCount": 5090,
+      "hadithList": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "Actions are judged by intentions, and every person will be rewarded according to his intention.",
+          "narrator": "Umar ibn Al-Khattab",
+          "collection": "Sahih Muslim"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Jami' At-Tirmidhi",
+      "hadithCount": 3956,
+      "hadithList": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "The best of you are those who learn the Quran and teach it.",
+          "narrator": "Uthman ibn Affan",
+          "collection": "Jami' At-Tirmidhi"
+        }
+      ]
+    }
+  ]
+}

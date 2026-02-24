@@ -1,0 +1,58 @@
+{
+  "services": [
+    {
+      "id": 1,
+      "name": "Quran",
+      "icon": "📖",
+      "description": "Read and listen to the Holy Quran",
+      "route": "Quran",
+      "color": "#10B981",
+      "isPremium": false
+    },
+    {
+      "id": 2,
+      "name": "Hadith",
+      "icon": "📚",
+      "description": "Collections of authentic Hadith",
+      "route": "Hadith",
+      "color": "#3B82F6",
+      "isPremium": false
+    },
+    {
+      "id": 3,
+      "name": "Tilawat",
+      "icon": "🎙️",
+      "description": "Audio and video Quranic recitations",
+      "route": "Tilawat",
+      "color": "#F59E0B",
+      "isPremium": false
+    },
+    {
+      "id": 4,
+      "name": "Islamic Calendar",
+      "icon": "📅",
+      "description": "Hijri calendar with prayer times",
+      "route": "Calendar",
+      "color": "#EF4444",
+      "isPremium": false
+    },
+    {
+      "id": 5,
+      "name": "Dua Collection",
+      "icon": "🤲",
+      "description": "Beautiful duas for daily life",
+      "route": "Dua",
+      "color": "#8B5CF6",
+      "isPremium": false
+    },
+    {
+      "id": 6,
+      "name": "Tasbeeh Counter",
+      "icon": "✨",
+      "description": "Digital counter for Tasbeeh",
+      "route": "Tasbeeh",
+      "color": "#EC4899",
+      "isPremium": false
+    }
+  ]
+}

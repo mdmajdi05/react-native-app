@@ -1,0 +1,53 @@
+{
+  "tilawat": {
+    "audio": [
+      {
+        "id": 1,
+        "title": "Al-Fatiha - Surah 1",
+        "reciter": "Abdul Basit Abdul Samad",
+        "url": "https://www.youtube.com/embed/dQw4w9WgXcQ",
+        "duration": "4:34",
+        "imageUrl": "https://via.placeholder.com/300x300?text=Al-Fatiha"
+      },
+      {
+        "id": 2,
+        "title": "Al-Baqarah - Surah 2",
+        "reciter": "Mishary Rashid Al-Afasy",
+        "url": "https://www.youtube.com/embed/dQw4w9WgXcQ",
+        "duration": "38:14",
+        "imageUrl": "https://via.placeholder.com/300x300?text=Al-Baqarah"
+      },
+      {
+        "id": 3,
+        "title": "Al-Imran - Surah 3",
+        "reciter": "Muhammad Al-Tablawi",
+        "url": "https://www.youtube.com/embed/dQw4w9WgXcQ",
+        "duration": "32:45",
+        "imageUrl": "https://via.placeholder.com/300x300?text=Al-Imran"
+      }
+    ],
+    "video": [
+      {
+        "id": 1,
+        "title": "Quran Recitation - Surah Al-Fatiha",
+        "url": "https://www.youtube.com/embed/M7lc1BCxL00",
+        "duration": "4:34",
+        "views": "1.2M"
+      },
+      {
+        "id": 2,
+        "title": "Taraweeh Recitations - Beautiful Quran",
+        "url": "https://www.youtube.com/embed/dQw4w9WgXcQ",
+        "duration": "45:00",
+        "views": "5.6M"
+      },
+      {
+        "id": 3,
+        "title": "Quran Recitation with English Translation",
+        "url": "https://www.youtube.com/embed/dQw4w9WgXcQ",
+        "duration": "30:15",
+        "views": "2.3M"
+      }
+    ]
+  }
+}

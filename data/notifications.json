@@ -1,0 +1,49 @@
+{
+  "notifications": [
+    {
+      "id": 1,
+      "title": "It's time for Zuhr Prayer",
+      "message": "Don't miss the Zuhr prayer. Be punctual in your daily prayers.",
+      "icon": "🕌",
+      "time": "2 hours ago",
+      "read": false,
+      "type": "prayer"
+    },
+    {
+      "id": 2,
+      "title": "New Hadith Posted",
+      "message": "Check out the latest collection of authentic Hadith from Sahih Al-Bukhari.",
+      "icon": "📚",
+      "time": "5 hours ago",
+      "read": false,
+      "type": "hadith"
+    },
+    {
+      "id": 3,
+      "title": "Quran Reading Streak",
+      "message": "You've read Quran for 7 consecutive days! Keep it up!",
+      "icon": "📖",
+      "time": "1 day ago",
+      "read": true,
+      "type": "achievement"
+    },
+    {
+      "id": 4,
+      "title": "Ramadan Countdown",
+      "message": "Only 45 days left until Ramadan. Prepare yourself spiritually.",
+      "icon": "🌙",
+      "time": "2 days ago",
+      "read": true,
+      "type": "reminder"
+    },
+    {
+      "id": 5,
+      "title": "Daily Dua",
+      "message": "'O Allah, grant us wisdom and understanding in our deen.'",
+      "icon": "🤲",
+      "time": "3 days ago",
+      "read": true,
+      "type": "dua"
+    }
+  ]
+}

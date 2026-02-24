@@ -1,0 +1,39 @@
+{
+  "shorts": [
+    {
+      "id": 1,
+      "title": "Beautiful Quran Recitation",
+      "url": "https://www.youtube.com/embed/dQw4w9WgXcQ",
+      "duration": "0:45",
+      "likes": 1200
+    },
+    {
+      "id": 2,
+      "title": "Islamic Motivation Daily",
+      "url": "https://www.youtube.com/embed/dQw4w9WgXcQ",
+      "duration": "0:59",
+      "likes": 3456
+    },
+    {
+      "id": 3,
+      "title": "Dua for Peace & Happiness",
+      "url": "https://www.youtube.com/embed/dQw4w9WgXcQ",
+      "duration": "0:52",
+      "likes": 2341
+    },
+    {
+      "id": 4,
+      "title": "Learn 5 Islamic Tips",
+      "url": "https://www.youtube.com/embed/dQw4w9WgXcQ",
+      "duration": "0:58",
+      "likes": 4521
+    },
+    {
+      "id": 5,
+      "title": "Prophet Muhammad's Sunnah",
+      "url": "https://www.youtube.com/embed/dQw4w9WgXcQ",
+      "duration": "0:45",
+      "likes": 1876
+    }
+  ]
+}
